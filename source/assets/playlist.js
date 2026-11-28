@@ -686,6 +686,42 @@ const ap = new APlayer({
       artist: '山冈晃',
       url: `${BASE_URL}/Promise of the Forgotten - 山冈晃.mp3`,
       cover: `${BASE_URL}/cover/Promise of the Forgotten - 山冈晃.png`
+    },
+    {
+      name: 'Signals',
+      artist: 'Lazer Boomerang',
+      url: `${BASE_URL}/Signals - Lazer Boomerang.mp3`,
+      cover: `${BASE_URL}/cover/Signals - Lazer Boomerang.png`
+    },
+    {
+      name: '如果可以',
+      artist: '韦礼安',
+      url: `${BASE_URL}/如果可以 - 韦礼安.mp3`,
+      cover: `${BASE_URL}/cover/如果可以 - 韦礼安.png`
+    },
+    {
+      name: '赤伶',
+      artist: 'HITA',
+      url: `${BASE_URL}/赤伶 - HITA.mp3`,
+      cover: `${BASE_URL}/cover/赤伶 - HITA.png`
+    },
+    {
+      name: '大鱼',
+      artist: '周深',
+      url: `${BASE_URL}/大鱼 - 周深.mp3`,
+      cover: `${BASE_URL}/cover/大鱼 - 周深.png`
     }
+    {
+      name: '最美的情缘',
+      artist: '魏新雨',
+      url: `${BASE_URL}/最美的情缘 - 魏新雨.mp3`,
+      cover: `${BASE_URL}/cover/最美的情缘 - 魏新雨.png`
+    }
+    /* {
+      name: '',
+      artist: '',
+      url: `${BASE_URL}/.mp3`,
+      cover: `${BASE_URL}/cover/.png`
+    },*/
   ]
 });
