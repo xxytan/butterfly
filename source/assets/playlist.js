@@ -710,14 +710,14 @@ const ap = new APlayer({
       artist: '周深',
       url: `${BASE_URL}/大鱼 - 周深.mp3`,
       cover: `${BASE_URL}/cover/大鱼 - 周深.png`
-    }
+    },
     {
       name: '最美的情缘',
       artist: '魏新雨',
       url: `${BASE_URL}/最美的情缘 - 魏新雨.mp3`,
       cover: `${BASE_URL}/cover/最美的情缘 - 魏新雨.png`
-    }
-    /* {
+    }/*,
+    {
       name: '',
       artist: '',
       url: `${BASE_URL}/.mp3`,
