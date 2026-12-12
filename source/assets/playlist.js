@@ -716,8 +716,14 @@ const ap = new APlayer({
       artist: '魏新雨',
       url: `${BASE_URL}/最美的情缘 - 魏新雨.mp3`,
       cover: `${BASE_URL}/cover/最美的情缘 - 魏新雨.png`
-    }/*,
+    },
     {
+      name: 'Infinite',
+      artist: 'Valence',
+      url: `${BASE_URL}/Infinite - Valence.mp3`,
+      cover: `${BASE_URL}/cover/Infinite - Valence.png`
+    }
+    /*,{
       name: '',
       artist: '',
       url: `${BASE_URL}/.mp3`,
