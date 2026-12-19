@@ -271,13 +271,13 @@ footer:
         - title: 其他站点
           item:
             - title: 资源分发
-              url: https://ports.oxue.de
-            - title: 资源加速
-              url: https://speed.oxue.de
+              url: https://files.oxue.de
+            #- title: 资源加速
+            #  url: https://speed.oxue.de
             - title: 静态资源托管
               url: https://assets.oxue.de
-            - title: 探针
-              url: https://status.oxue.de
+            #- title: 探针
+            #  url: https://status.oxue.de
     - content:
         - title: 挂件
           item:
@@ -302,7 +302,7 @@ footer:
   copyright:
     enable: true
     version: false
-  custom_text: <a target="_blank" href="https://icp.gov.moe/?keyword=20252235">萌ICP备20252235号</a>
+  custom_text: <a target="_blank" href="https://icp.gov.moe/20252235.html">萌ICP备20252235号</a>
 
 # --------------------------------------
 # Aside Settings

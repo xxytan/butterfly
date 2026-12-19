@@ -722,6 +722,12 @@ const ap = new APlayer({
       artist: 'Valence',
       url: `${BASE_URL}/Infinite - Valence.mp3`,
       cover: `${BASE_URL}/cover/Infinite - Valence.png`
+    },
+    {
+      name: 'Базовый минимум',
+      artist: 'SABI、MIA BOYKA',
+      url: `${BASE_URL}/Базовый минимум - SABI、MIA BOYKA.mp3`,
+      cover: `${BASE_URL}/cover/Базовый минимум - SABI、MIA BOYKA.jpg`
     }
     /*,{
       name: '',
