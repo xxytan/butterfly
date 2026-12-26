@@ -721,7 +721,7 @@ const ap = new APlayer({
       name: 'Infinite',
       artist: 'Valence',
       url: `${BASE_URL}/Infinite - Valence.mp3`,
-      cover: `${BASE_URL}/cover/Infinite - Valence.png`
+      cover: `${BASE_URL}/cover/Infinite - Valence.jpg`
     },
     {
       name: 'Базовый минимум',

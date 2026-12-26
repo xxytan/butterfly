@@ -5,5 +5,5 @@ type: 'tags'
 orderby: random
 order: 1
 comments: false
-top_img: false
+top_img: transparent
 ---

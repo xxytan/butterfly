@@ -77,7 +77,7 @@ default_top_img: false
 index_img: 'https://uapis.cn/api/v1/image/bing-daily?date=2026-06-10&resolution=1080'
 
 # The banner image of archive page
-archive_img:
+archive_img: transparent
 
 # Note: tag page, not tags page
 tag_img:
