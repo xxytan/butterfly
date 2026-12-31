@@ -330,7 +330,7 @@ aside:
       link: https://github.com/xxytan
   card_announcement:
     enable: true
-    content: 棍母
+    content: 站点评论因不可抗力因素展示下线，还有就是元旦快乐呀🎉
   card_recent_post:
     enable: true
     # If set 0 will show all
